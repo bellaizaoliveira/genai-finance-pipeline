@@ -1,0 +1,42 @@
+[
+  {
+    "id": "doc_001",
+    "tipo": "Ata do Copom",
+    "titulo": "Ata da 264ª Reunião do Comitê de Política Monetária",
+    "data": "2024-11-07",
+    "fonte": "Banco Central do Brasil",
+    "texto": "O Comitê de Política Monetária (Copom) decidiu, por unanimidade, elevar a taxa Selic em 0,50 ponto percentual, de 10,50% para 11,00% ao ano. O Comitê avalia que o cenário externo seguiu adverso, com incerteza elevada decorrente das perspectivas para a política econômica nos Estados Unidos. No cenário doméstico, o mercado de trabalho e a atividade econômica seguem mais aquecidos do que o esperado. A inflação acumulada em doze meses segue acima do intervalo de tolerância da meta. As projeções de inflação do Copom para os cenários de referência se situam em torno de 4,5% para 2024 e 3,9% para 2025. O Copom avalia que a situação atual — marcada por expectativas de inflação desancoradas, projeções de inflação elevadas, inflação corrente acima da meta, e atividade econômica acima do esperado — exige uma política monetária contracionista. O ritmo de ajuste de 0,50 p.p. é compatível com o cenário de convergência da inflação à meta dentro do horizonte relevante. O Copom ressalta que os próximos passos da política monetária poderão ser ajustados, e não hesitará em revisitar o ritmo de ajuste se o cenário prospectivo assim o demandar."
+  },
+  {
+    "id": "doc_002",
+    "tipo": "Resultado Corporativo",
+    "titulo": "Release de Resultados — Banco Itaú Unibanco 3T24",
+    "data": "2024-11-05",
+    "fonte": "Itaú Unibanco RI",
+    "texto": "O Itaú Unibanco registrou lucro líquido recorrente de R$ 9,8 bilhões no terceiro trimestre de 2024, crescimento de 15,1% em relação ao mesmo período do ano anterior. O retorno sobre o patrimônio líquido (ROE) atingiu 22,7%, o maior da história do banco. A carteira de crédito total expandiu 9,8% em doze meses, atingindo R$ 1,24 trilhão. O segmento de pessoas físicas cresceu 11,3%, impulsionado por crédito pessoal e cartão de crédito. O índice de inadimplência (NPL acima de 90 dias) recuou de 2,9% para 2,7%, reflexo de maior seletividade na concessão. As receitas de prestação de serviços cresceram 6,2%, com destaque para gestão de recursos e serviços de conta corrente. A base de clientes ativos atingiu 100 milhões, com 78% operando exclusivamente pelo aplicativo. O guidance para crescimento da carteira de crédito em 2024 foi revisado para 9,5% a 12,5%, ante 8,5% a 11,5% anteriormente."
+  },
+  {
+    "id": "doc_003",
+    "tipo": "Análise Macroeconômica",
+    "titulo": "Panorama Macroeconômico Brasil — Outubro 2024",
+    "data": "2024-10-31",
+    "fonte": "Departamento de Pesquisa Econômica",
+    "texto": "O PIB brasileiro surpreendeu positivamente no terceiro trimestre de 2024, com crescimento de 3,4% em relação ao mesmo período do ano anterior, acima das projeções do mercado de 2,9%. O setor de serviços foi o principal motor, crescendo 3,8%, enquanto a agropecuária contribuiu com 2,6%. O mercado de trabalho permanece aquecido, com taxa de desemprego em 6,2%, mínima histórica da série. A massa salarial real cresceu 7,1% em doze meses, sustentando o consumo das famílias. A inflação medida pelo IPCA acumulou 4,7% nos últimos doze meses, pressionada por alimentação e energia. O câmbio sofreu desvalorização de 18% no ano, pressionado pela incerteza fiscal doméstica e pelo fortalecimento global do dólar. O risco-país (CDS 5 anos) ampliou para 185 pontos-base. O déficit primário do governo central acumulou R$ 68 bilhões no ano, acima da meta de R$ 0. As projeções para o PIB de 2024 foram revisadas para 3,2% (de 2,5% em janeiro), enquanto a Selic terminal é esperada em 13,75% para o ciclo atual."
+  },
+  {
+    "id": "doc_004",
+    "tipo": "Nota de Risco",
+    "titulo": "Alerta de Risco — Setor Imobiliário Chinês",
+    "data": "2024-10-15",
+    "fonte": "Área de Gestão de Riscos",
+    "texto": "A crise do setor imobiliário chinês aprofundou-se significativamente em outubro de 2024, com a inadimplência de desenvolvedoras atingindo USD 520 bilhões em dívidas reestruturadas ou em default. A Evergrande teve sua liquidação ordenada por tribunal de Hong Kong, com ativos estimados em USD 17 bilhões contra passivos de USD 328 bilhões. O índice de preços de imóveis residenciais nas 70 maiores cidades caiu 6,1% em doze meses. As medidas de estímulo anunciadas pelo governo — incluindo redução de juros hipotecários e relaxamento de restrições de compra — foram recebidas com ceticismo pelo mercado. O setor imobiliário representa 25-30% do PIB chinês quando consideradas atividades relacionadas. Os impactos para o Brasil incluem: redução da demanda chinesa por commodities (minério de ferro -12% no trimestre), pressão de desvalorização cambial, e contágio nos mercados financeiros globais com fuga para ativos seguros. Instituições financeiras brasileiras com exposição a commodities e exportadores devem monitorar o cenário com atenção elevada."
+  },
+  {
+    "id": "doc_005",
+    "tipo": "Relatório Setorial",
+    "titulo": "Fintechs Brasileiras — Panorama e Perspectivas 2025",
+    "data": "2024-10-20",
+    "fonte": "Associação Brasileira de Fintechs",
+    "texto": "O ecossistema de fintechs brasileiro atingiu 1.681 empresas ativas em 2024, crescimento de 14% em relação a 2023, consolidando o Brasil como o maior mercado de fintechs da América Latina. O segmento de pagamentos lidera com 34% das empresas, seguido por crédito (21%) e gestão financeira (18%). O Pix processou 5,7 bilhões de transações no terceiro trimestre de 2024, crescimento de 67% ano a ano, consolidando-se como o principal meio de pagamento do país. O Nubank atingiu 100 milhões de clientes globais, com lucro líquido de USD 553 milhões no 3T24 e ROE de 30%. O mercado de Open Finance conta com 47 milhões de consentimentos ativos, habilitando personalização de produtos e portabilidade de dados. Os investimentos em fintechs brasileiras somaram USD 890 milhões em 2024, com foco em crédito embedded e BaaS (Banking as a Service). A regulação do Banco Central tem sido catalisador do setor, com o sandbox regulatório permitindo testagem de modelos inovadores. As perspectivas para 2025 incluem expansão do crédito com IA, crescimento de seguros digitais e consolidação do mercado via M&A."
+  }
+]
